@@ -1,5 +1,7 @@
 # RAG question-answering bot with mutation testing
 
+Name: Fatima Tul Zahra
+
 Python 3.12, Linux, macOS or WSL (mutmut does not run on plain Windows).
 
 ## Setup

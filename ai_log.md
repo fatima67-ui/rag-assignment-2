@@ -1,4 +1,6 @@
 # AI log
+
+Name: Fatima Tul Zahra
 AI assistant used: Claude.
 
 ## 1. Building the solution

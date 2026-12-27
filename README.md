@@ -2,6 +2,8 @@
 
 Name: Fatima Tul Zahra
 
+Repository: https://github.com/fatima67-ui/rag-assignment-2
+
 Python 3.12, Linux, macOS or WSL (mutmut does not run on plain Windows).
 
 ## Setup

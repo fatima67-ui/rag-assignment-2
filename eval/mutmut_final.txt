@@ -1,0 +1,2 @@
+    rag.x_chunk_text__mutmut_24: segfault
+    rag.x_chunk_text__mutmut_25: timeout

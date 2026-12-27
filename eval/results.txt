@@ -1,0 +1,36 @@
+
+size=200 overlap=40 chunks=39
+  HIT  top=0.657 How many layers does the OSI model have?
+  HIT  top=0.691 What are the steps of the TCP three-way handshake?
+  HIT  top=0.707 How long is the UDP header and what fields does it have?
+  HIT  top=0.732 How many usable host addresses are in a /24 subnet?
+  HIT  top=0.606 Which DNS record type gives the mail server of a domain?
+  HIT  top=0.550 What does HTTP status code 404 mean?
+  HIT  top=0.533 Which algorithm does OSPF use to find the shortest path?
+  HIT  top=0.630 How does a switch learn MAC addresses?
+  HIT  top=0.684 What is the difference between symmetric and asymmetric encryption?
+  HIT  top=0.712 What is an equivalent mutant?
+  HIT  top=0.405 What do the ACID properties stand for?
+  HIT  top=0.596 How does TCP avoid overwhelming a slow receiver?
+  I don't know top=0.000 What is the recipe for chicken biryani?
+  I don't know top=0.000 Who won the 1992 Cricket World Cup?
+  I don't know top=0.000 How does photosynthesis work in plants?
+  hit rate@3 = 12/12 = 100%
+
+size=500 overlap=100 chunks=17
+  HIT  top=0.673 How many layers does the OSI model have?
+  HIT  top=0.579 What are the steps of the TCP three-way handshake?
+  HIT  top=0.748 How long is the UDP header and what fields does it have?
+  HIT  top=0.679 How many usable host addresses are in a /24 subnet?
+  HIT  top=0.558 Which DNS record type gives the mail server of a domain?
+  HIT  top=0.552 What does HTTP status code 404 mean?
+  HIT  top=0.512 Which algorithm does OSPF use to find the shortest path?
+  HIT  top=0.611 How does a switch learn MAC addresses?
+  HIT  top=0.491 What is the difference between symmetric and asymmetric encryption?
+  HIT  top=0.627 What is an equivalent mutant?
+  HIT  top=0.367 What do the ACID properties stand for?
+  HIT  top=0.588 How does TCP avoid overwhelming a slow receiver?
+  I don't know top=0.000 What is the recipe for chicken biryani?
+  I don't know top=0.000 Who won the 1992 Cricket World Cup?
+  I don't know top=0.000 How does photosynthesis work in plants?
+  hit rate@3 = 12/12 = 100%
